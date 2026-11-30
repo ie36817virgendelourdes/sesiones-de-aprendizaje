@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>CNPIE 2027 · Generador Pedagógico FONDEP</title>
+    <meta
+      name="description"
+      content="Formula, audita con Rúbrica Nivel IV y exporta en Word o PDF tus proyectos CNPIE 2027 del FONDEP (Anexos 2A, 2B, 2C y 2D) sin internet, con dictado por voz."
+    />
+    <meta
+      name="keywords"
+      content="CNPIE 2027, FONDEP, proyectos de innovación educativa, investigación acción participativa, IAPE, Anexo 2A, Anexo 2B, Anexo 2C, Anexo 2D, MSE-SFT, docentes Perú, MINEDU, Rúbrica Nivel IV, Árbol de Problemas, KipuIA"
+    />
+    <meta name="author" content="KipuIA · CNPIE 2027 FONDEP" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- OpenGraph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_PE" />
+    <meta property="og:site_name" content="KipuIA · CNPIE 2027 FONDEP" />
+    <meta property="og:title" content="CNPIE 2027 · Generador Pedagógico FONDEP" />
+    <meta
+      property="og:description"
+      content="Formula, audita con Rúbrica Nivel IV y exporta en Word o PDF tus proyectos CNPIE 2027 del FONDEP (Anexos 2A, 2B, 2C y 2D) sin internet, con dictado por voz."
+    />
+    <meta property="og:image" content="/src/assets/images/fondep_cnpie_og_card_1795558480682.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1376" />
+    <meta property="og:image:height" content="768" />
+    <meta
+      property="og:image:alt"
+      content="KipuIA · Generador Pedagógico FONDEP CNPIE 2027 para Proyectos de Innovación e Investigación Educativa"
+    />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CNPIE 2027 · Generador Pedagógico FONDEP" />
+    <meta
+      name="twitter:description"
+      content="Formula, audita con Rúbrica Nivel IV y exporta en Word o PDF tus proyectos CNPIE 2027 del FONDEP (Anexos 2A, 2B, 2C y 2D) sin internet, con dictado por voz."
+    />
+    <meta name="twitter:image" content="/src/assets/images/fondep_cnpie_og_card_1795558480682.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="KipuIA · Generador Pedagógico FONDEP CNPIE 2027"
+    />
+
+    <!-- PWA & Mobile -->
+    <meta name="theme-color" content="#991b1b" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="CNPIE 2027" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+
+    <script>
+      (function () {
+        try {
+          window.__kipuDeferredInstallPrompt = null;
+          window.__kipuAppInstalled = false;
+          window.addEventListener('beforeinstallprompt', function (e) {
+            e.preventDefault();
+            window.__kipuDeferredInstallPrompt = e;
+            window.dispatchEvent(new CustomEvent('kipu-install-prompt-captured'));
+          });
+          window.addEventListener('appinstalled', function () {
+            window.__kipuDeferredInstallPrompt = null;
+            window.__kipuAppInstalled = true;
+            window.dispatchEvent(new CustomEvent('kipu-app-installed'));
+          });
+          var url = window.location.origin + window.location.pathname;
+          var canonical = document.querySelector('link[rel="canonical"]');
+          if (!canonical) {
+            canonical = document.createElement('link');
+            canonical.setAttribute('rel', 'canonical');
+            document.head.appendChild(canonical);
+          }
+          canonical.setAttribute('href', url);
+          var ogUrl = document.querySelector('meta[property="og:url"]');
+          if (!ogUrl) {
+            ogUrl = document.createElement('meta');
+            ogUrl.setAttribute('property', 'og:url');
+            document.head.appendChild(ogUrl);
+          }
+          ogUrl.setAttribute('content', url);
+          var ogImg = document.querySelector('meta[property="og:image"]');
+          var twImg = document.querySelector('meta[name="twitter:image"]');
+          if (ogImg) {
+            var ogSrc = ogImg.getAttribute('content') || '';
+            if (ogSrc.charAt(0) === '/') ogImg.setAttribute('content', window.location.origin + ogSrc);
+          }
+          if (twImg) {
+            var twSrc = twImg.getAttribute('content') || '';
+            if (twSrc.charAt(0) === '/') twImg.setAttribute('content', window.location.origin + twSrc);
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "CNPIE 2027 · Generador Pedagógico FONDEP",
+        "alternateName": "KipuIA CNPIE 2027",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web, Android, iOS",
+        "inLanguage": "es-PE",
+        "description": "Formula, audita con Rúbrica Nivel IV y exporta en Word o PDF tus proyectos CNPIE 2027 del FONDEP (Anexos 2A, 2B, 2C y 2D) sin internet, con dictado por voz.",
+        "audience": {
+          "@type": "EducationalAudience",
+          "educationalRole": "teacher"
+        },
+        "featureList": [
+          "Formulación offline de proyectos FONDEP CNPIE 2027 (Anexos 2A, 2B, 2C y 2D)",
+          "Comparativa automática con la Rúbrica de Nivel IV",
+          "Árbol de Problemas y Árbol de Objetivos sincronizados",
+          "Dictado por voz y panel visual de completitud",
+          "Exportación a Word (.doc), PDF nativo, HTML y respaldo JSON"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "PEN"
+        }
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;600;700&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

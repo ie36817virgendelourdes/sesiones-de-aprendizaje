@@ -1,0 +1,6 @@
+{
+  "name": "CNPIE 2027 · Generador Pedagógico FONDEP",
+  "description": "Formula, audita con Rúbrica Nivel IV y exporta en Word o PDF tus proyectos CNPIE 2027 del FONDEP (Anexos 2A, 2B, 2C y 2D) sin internet, con dictado por voz.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
